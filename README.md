@@ -12,7 +12,7 @@
 一套受极简桌面交互美学启发的 Windows 轻量桌面组件套件：**TopClock**（顶部极简时钟）与 **StageFlow**（左侧 3D 窗口流）。<br />
 原生编译 · 零外部依赖 · 低至 ~80 MB 内存
 
-[下载最新版本 (Releases)](../../releases) · [快速编译](#从源码构建) · [English](#-english)
+[下载最新版本 (Releases)](https://github.com/Ouuu101/StageFlow-Suite/releases) · [快速编译](#从源码构建) · [English](#-english)
 
 </div>
 
@@ -62,7 +62,7 @@
 ## 快速使用
 
 ### 方式一：直接下载（推荐）
-前往右侧 [**Releases**](../../releases) 页面下载编译好的 `TopClock.exe` 与 `StageFlow.exe`，放到任意文件夹双击即可运行。
+前往右侧 [**Releases**](https://github.com/Ouuu101/StageFlow-Suite/releases) 页面下载编译好的 `TopClock.exe` 与 `StageFlow.exe`，放到任意文件夹双击即可运行。
 
 ### 方式二：从源码构建
 无需安装 Visual Studio，在 Windows 10 / 11 上直接运行根目录的 `build.bat` 即可完成编译（产物位于 `releases\` 目录）：
